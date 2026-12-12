@@ -1,0 +1,24 @@
+[project]
+name = "analyst-dashboard"
+version = "0.1.0"
+description = "Screen US-listed stocks by firm-level price target consensus"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2,<4",
+    "streamlit>=1.45,<2",
+    "yfinance>=0.2.55,<2",
+]
+
+[project.scripts]
+analyst-refresh = "analyst_dashboard.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

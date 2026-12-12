@@ -1,0 +1,12 @@
+{
+  "scanned": "2026-12-12",
+  "findings": {
+    "framework": "Streamlit, app.py:25",
+    "palette": "dashboard.css:1, .streamlit/config.toml:1, src/analyst_dashboard/presentation.py:5",
+    "fonts": "Host Grotesk, system-ui, dashboard.css:32",
+    "spacing": "12px gap, dashboard.css:10",
+    "motion": "button hover, dashboard.css:17"
+  },
+  "preserve": ["data", "filters and ranking", "stock selection", "research and refresh"],
+  "introduce": ["Rim dark theme", "aligned numeric columns", "mobile settings disclosure"]
+}

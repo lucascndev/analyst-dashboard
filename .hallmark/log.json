@@ -1,0 +1,17 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "app",
+  "shape": "app screen",
+  "theme": "rim",
+  "axes": "dark/grotesk-sans/warm",
+  "nav": "search, timestamp and refresh",
+  "signature": "ranked upside and selected stock's firm targets",
+  "imagery": "product",
+  "photos": [],
+  "waived": [],
+  "prompt": "Pick a correct theme / palette & update the UI to look less vibecoded / slop.",
+  "date": "2026-12-12"
+ }
+]
